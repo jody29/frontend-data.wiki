@@ -4,7 +4,7 @@
 * [Logboek](https://github.com/jody29/TechTrack/wiki/Logboek)
 
 ## 📝 Documentatie
-* [Functional Programming](https://github.com/jody29/functional-programming/wiki/Functional-Programming)
+* [D3.js]()
 
 ## 📈 Evaluatie
 * [Rubric](https://github.com/jody29/functional-programming/wiki/Rubric)
