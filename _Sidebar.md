@@ -3,7 +3,7 @@
 ## 🗓 Proces
 * [Logboek](https://github.com/jody29/TechTrack/wiki/Logboek)
 
-## 📋 Survey Data Cleaning
+## 📋 Rendering Data with D3.js
 * [Data binnenhalen](https://github.com/jody29/TechTrack/wiki/Data-binnenhalen)
 * [Data opschonen](https://github.com/jody29/TechTrack/wiki/Data-opschonen)
 * [Data renderen](https://github.com/jody29/functional-programming/wiki/Data-renderen)
