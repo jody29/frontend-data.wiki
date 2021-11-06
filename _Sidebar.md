@@ -10,4 +10,4 @@
 
 ## 📈 Evaluatie
 * [Evaluatie](https://github.com/jody29/frontend-data/wiki/Evaluatie)
-* [Rubric](https://github.com/jody29/functional-programming/wiki/Rubric)
+* [Rubric](https://github.com/jody29/frontend-data/wiki/Rubric)
