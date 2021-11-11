@@ -4,7 +4,7 @@
 * [Logboek](https://github.com/jody29/frontend-data/wiki/Logboek)
 
 ## 📝 Documentatie
-* [D3.js]()
+* [D3.js](https://github.com/jody29/frontend-data/wiki/D3.js)
 
 ## 🖊️ Notities
 
