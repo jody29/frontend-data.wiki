@@ -3,7 +3,7 @@
 ## 🗓 Proces
 * [Logboek](https://github.com/jody29/frontend-data/wiki/Logboek)
 
-## D3.js
+## :bar_chart: D3.js
 * [Barchart](https://github.com/jody29/frontend-data/wiki/Render-Barchart)
 
 ## 📝 Documentatie
