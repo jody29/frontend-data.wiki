@@ -1,25 +1,40 @@
 ## 📅 Dag 1 (08-11-2021)
 ### Wat heb ik gedaan?
+* college over SVG gevolgd
+* beetje uitgeprobeerd met SVG's maken in HTML
+* bedenken wat voor visualisatie ik zou willen maken van mijn dataset
 
 ### Waar liep ik tegen aan?
-
+Ik liep eigenlijk nergens echt tegen aan vandaag. Wat dat betreft ging SVG mij best gemakkelijk af.
 
 ### Wat ga ik morgen doen?
-
+Ik weet nog niet wat ik morgen wil gaan doen. Morgen krijgen we een college over d3.js en van daaruit kan ik gaan kijken wat ik ga doen.
 
 ## 📅 Dag 2 (09-11-2021)
 ### Wat heb ik gedaan?
+* college gevolgd over d3
+* documentatie van d3 lezen
+* d3 tutorial volgen
+* uitproberen met d3
 
 ### Waar liep ik tegen aan?
+Vandaag was wel wat lastiger voor mij. Vooral omdat ik niet echt wist wat ik wilde gaan visualiseren. Ook wist ik nog niet echt welke dataset ik nou eigenlijk wilde gaan gebruiken. Ik was van plan om de dataset van de survey te gebruiken, maar hiermee kon ik gewoon niet zo veel. Ook had ik wel moeite met de d3 tutorial.
 
 ### Wat ga ik morgen doen?
+Morgen ga ik proberen een barchart te kunnen maken in d3. Als dit lukt dan kijk ik verder wat ik kan doen om mezelf uit te dagen.
 
 ## 📅 Dag 3 (10-11-2021)
 ### Wat heb ik gedaan?
+* college gevolgd
+* veel uitproberen met d3
+* geschikte dataset gevonden
+* barchart vanuit dataset gemaakt
 
 ### Waar liep ik tegen aan?
+Vandaag had ik vooral moeite met het vinden van een geschikte dataset. Uiteindelijk is dit wel gelukt en vanaf toen ging het eigenlijk best lekker voor mij.
 
 ### Wat ga ik morgen doen?
+Morgen wil ik gaan kijken of ik een wat geavanceerde datavisualisatie kan gaan maken met d3. Ik wil bijvoorbeeld gaan kijken of ik een kaart kan gaan renderen met d3. Ik wil dat alle vaccinatie graden per gemeenten op de kaart worden getoond.
 
 ## 📅 Dag 4 (11-11-2021)
 ### Wat heb ik gedaan?
