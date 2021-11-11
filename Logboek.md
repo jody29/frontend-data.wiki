@@ -38,10 +38,14 @@ Morgen wil ik gaan kijken of ik een wat geavanceerde datavisualisatie kan gaan m
 
 ## 📅 Dag 4 (11-11-2021)
 ### Wat heb ik gedaan?
+* college gevolgd over transities in d3
+* gewerkt aan wiki
 
 ### Waar liep ik tegen aan?
+Vandaag heb ik vooral aan mijn wiki gewerkt. Ik liep nergens echt tegen aan.
 
 ### Wat ga ik morgen doen?
+Morgen ga ik onderzoek doen naar hoe ik een choropletische kaart in d3 kan renderen. Ik wil namelijk van alle gemeenten in Nederland de vaccinatie graad weergeven.
 
 ## 📅 Dag 5 (12-11-2021)
 ### Wat heb ik gedaan?
