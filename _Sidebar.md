@@ -1,7 +1,7 @@
 ## 🏠 [Home](https://github.com/jody29/frontend-data/wiki)
 
 ## 🗓 Proces
-* [Logboek](https://github.com/jody29/TechTrack/wiki/Logboek)
+* [Logboek](https://github.com/jody29/frontend-data/wiki/Logboek)
 
 ## 📝 Documentatie
 * [D3.js]()
