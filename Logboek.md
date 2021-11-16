@@ -49,24 +49,36 @@ Morgen ga ik onderzoek doen naar hoe ik een choropletische kaart in d3 kan rende
 
 ## 📅 Dag 5 (12-11-2021)
 ### Wat heb ik gedaan?
+* onderzoek gedaan naar choropletische kaart in d3 renderen
+* datasets gezocht voor geojson van nederland
+* veel trial en error
 
 ### Waar liep ik tegen aan?
+Ik had vooral moeite met het zoeken van een goeie dataset om mijn kaart te renderen
 
 ### Wat ga ik volgende week doen?
+Volgende week ga ik verder met het proberen te renderen van mijn kaart
 
 ## 📅 Dag 6 (15-11-2021)
 ### Wat heb ik gedaan?
+* geojson bestand gevonden voor kaart van nederland
+* projecteren van kaart in d3
 
 ### Waar liep ik tegen aan?
+Ik had vooral moeite met het renderen van een kaart. Ik had op een gegeven moment wel een geojson bestand, maar hier klopte de coördinaten niet van. Vervolgens had ik wel een goede geojson bestand, maar had ik nog geen projectie gemaakt voor mijn geoPath. Hierdoor maakte hij niet de juiste paths aan voor het SVG.
 
 ### Wat ga ik morgen doen?
+Morgen ga ik proberen de fill van alle paths te refereren naar de vaccinatiegraad van die gemeente.
 
 ## 📅 Dag 7 (16-11-2021)
 ### Wat heb ik gedaan?
+* kleuren toevoegen aan gemeentes
 
 ### Waar liep ik tegen aan?
+Bepaalde gemeentes kregen wel een kleur, maar de meeste gemeentes kregen geen fill. Dit komt denk ik omdat de 2 datasets niet overeenkomen met gemeente namen. Ik heb ook geen idee hoe ik dit moet oplossen.
 
 ### Wat ga ik morgen doen?
+Morgen ga ik vragen hoe ik bovenstaand probleem kan oplossen. Ook wil ik zo ver mogelijk zijn met mijn wiki
 
 ## 📅 Dag 8 (17-11-2021)
 ### Wat heb ik gedaan?
