@@ -49,21 +49,21 @@
 
 ## Application of subject matter
 ### 1-2
-* Git and d3 are used
-* The project runs without errors
-* Data is loaded with d3
-* There is a representation of data
+* ✅ Git and d3 are used
+* ✅ The project runs without errors
+* ✅ Data is loaded with d3
+* ✅ There is a representation of data
 
 ### 3-4
-* Data is rendered with d3
-* Interpreting the representation is easier than interpreting the data itself
+* ✅ Data is rendered with d3
+* ✅ Interpreting the representation is easier than interpreting the data itself
 
 ### 5-6
-* Data is transformed
-* The data in the visualization is changed using the d3 update pattern to make an interactive representation
+* ✅ Data is transformed
+* ✅ The data in the visualization is changed using the d3 update pattern to make an interactive representation
 
 ### 7-8
-* Representation and use of d3 go beyond an example: there are demonstrable additions like well-chosen interaction methods, animation, multiple chart types, or user input
+* ✅ Representation and use of d3 go beyond an example: there are demonstrable additions like well-chosen interaction methods, animation, multiple chart types, or user input
 
 ### 9-10
 * ❓ The way the student applies subject matter is more advanced than what they were taught in class.
@@ -71,48 +71,48 @@
 
 ## Understanding
 ### 1-2
-* There is substantial own code
-* The student can explain the code that exists
+* ✅ There is substantial own code
+* ✅ The student can explain the code that exists
 
 ### 3-4
-* The student can explain some parts of their code, how some parts works together, and some technical choices
+* ✅ The student can explain some parts of their code, how some parts works together, and some technical choices
 
 ### 5-6
-* The student can explain every part of their code, how everything works together, and why patters are used instead of alternatives.
-* The project is structured logically.
+* ✅ The student can explain every part of their code, how everything works together, and why patters are used instead of alternatives.
+* ✅ The project is structured logically.
 
 ### 7-8
-* The project is complex but can easily be understood.
-* Alternatives to patterns covered in class was used that were great choices
+* ✅ The project is complex but can easily be understood.
+* ✅ Alternatives to patterns covered in class was used that were great choices
 
 ### 9-10
 * ❓ The student deeply understands JavaScript and a geeky / nerdy conversation can be held about this
 
 ## Quality
 ### 1-2
-* The project is handed in on time, working, documented, and on GitHub
+* ✅ The project is handed in on time, working, documented, and on GitHub
 
 ### 3-4
-* Code style is consistent
-* Code and project are partially documented
+* ✅ Code style is consistent
+* ✅ Code and project are partially documented
 
 ### 5-6
-* Code adheres to standards
-* Docs cover what the project is and does
+* ✅ Code adheres to standards
+* ✅ Docs cover what the project is and does
 
 ### 7-8
-* Code quality is good and enforced
-* Docs are useful and professional
+* ✅ Code quality is good and enforced
+* ✅ Docs are useful and professional
 
 ### 9-10
 * ❓ Code and docs both read like great books
 
 ## Process
 ### 1-2
-* Process is partially documented in the wiki
+* ✅ Process is partially documented in the wiki
 
 ### 3-4
-* Process is properly documented
+* ✅ Process is properly documented
 
 ### 5-6
 * Choices are evaluated and documented
