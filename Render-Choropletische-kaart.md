@@ -22,6 +22,7 @@ export default d3.json(gemeenten).then( // fetch the municipalities
     gemeentenData = data.features // assigning the featurelist to gemeentenData
 })
 ```
+Nadat ik de geojson bestand heb opgehaald en opgeschoond, haal ik de data op van de vaccinatie graden per gemeente. Deze data haal ik van het RIVM. De data schoon ik vervolgens op door een aantal filters. Hierna voeg ik de naam van de gemeente en de vaccinatie percentage van deze gemeente toe als object aan een array.
 
 ```js
 .then(
