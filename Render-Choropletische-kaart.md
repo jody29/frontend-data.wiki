@@ -3,7 +3,7 @@ Nadat het mij gelukt is om een barchart te maken in d3, had ik het gevoel dat ik
 ```json
 {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[4.836904719830233,51.71261186219708],[4.842367931828861,51.67965404535827],[4.781071321809747,51.66390211812952],[4.787505939028108,51.63704801116956],[4.731388847030403,51.64299386821649],[4.699059657817242,51.638073190658574],[4.684902977273319,51.666366490887185],[4.64513658535018,51.71906732347356],[4.676304223904792,51.724923649009945],[4.698553145800539,51.72199204842582],[4.733650891305746,51.73650736658969],[4.764199375929489,51.759857403256646],[4.853126170313312,51.750748274252956],[4.836904719830233,51.71261186219708]]]},"properties":{"fid":1,"code":"1719","gemeentena":"Drimmelen"}},
 ```
-
+## Data binnenhalen
 Hier haal ik het geojson bestand binnen met een d3.json methode. Vervolgens loop ik over de data.features. De features zijn de gemeentes en hun coördinaten. Om uiteindelijk overeen te komen met de data over de vaccinaties heb ik de namen van de gemeentes door een paar filters gehaald. Alle data gaat uiteindelijk in het variabel gemeentenData
 
 ```js
