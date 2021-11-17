@@ -1,5 +1,5 @@
 ## Wat ging er goed?
+De afgelopen 2 weken heb ik vooral snel geleerd met de library van d3 te gebruiken. Ik had in het begin beetje moeite om d3 onder de knie te krijgen, maar na veel trial en error en veel vragen stellen ben ik aanzienlijk beter geworden. Ook vind ik het goed dat ik nu iets meer aan mijn documentatie heb gedaan, dit kreeg ik bij functional-programming namelijk als feedback dat dit heel erg AVV was.
 
 ## Wat kon er beter?
-
-## Feedback van mede-studenten
+Ik had wat meer kunnen pushen naar mijn repo. Ik merk namelijk dat ik in het begin heel weinig commits heb en op het einde heb ik juist heel veel commits. Dit komt vooral, omdat ik in het begin heel zoekende ben en dus niet zo snel wil gaan pushen. Ook heb ik het gevoel dat ik op school veel te weinig heb gedaan, hierdoor heb de kans op extra feedback misgelopen.
