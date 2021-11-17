@@ -71,5 +71,5 @@ function update(new_data) {
 }
 ```
 
-Nu het mij gelukt is om een barchart te kunnen renderen met d3, wil ik mezelf opnieuw uitdagen door een choropletische kaart van Nederland te renderen. Hoe ik dit ga doen zie je in mijn [proces om een kaart te renderen]()
+Nu het mij gelukt is om een barchart te kunnen renderen met d3, wil ik mezelf opnieuw uitdagen door een choropletische kaart van Nederland te renderen. Hoe ik dit ga doen zie je in mijn [proces om een kaart te renderen](https://github.com/jody29/frontend-data/wiki/Render-Choropletische-kaart)
 
