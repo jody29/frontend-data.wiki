@@ -82,14 +82,22 @@ Morgen ga ik vragen hoe ik bovenstaand probleem kan oplossen. Ook wil ik zo ver 
 
 ## 📅 Dag 8 (17-11-2021)
 ### Wat heb ik gedaan?
+* college over svg en d3 gevolgd
+* choropletische kaart afgemaakt
 
 ### Waar liep ik tegen aan?
+Ik had vandaag ff moeite met het verkrijgen van een attribute in een element. Uiteindelijk was het me gelukt doormiddel van e.target.getAttribute()
 
 ### Wat ga ik morgen doen?
+Morgen ga ik mijn wiki afmaken en alles opleveren.
 
 ## 📅 Dag 9 (18-11-2021)
 ### Wat heb ik gedaan?
+* wiki afgemaakt
+* opdracht ingeleverd
 
 ### Waar liep ik tegen aan?
+liep vandaag nergens tegen aan
 
 ### Wat ga ik morgen doen?
+mondeling met docent over mijn gemaakte werk
