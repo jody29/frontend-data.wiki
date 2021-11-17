@@ -66,7 +66,7 @@
 * ✅ Representation and use of d3 go beyond an example: there are demonstrable additions like well-chosen interaction methods, animation, multiple chart types, or user input
 
 ### 9-10
-* ❓ The way the student applies subject matter is more advanced than what they were taught in class.
+* ✅ The way the student applies subject matter is more advanced than what they were taught in class.
 * :x: let’s switch places.
 
 ## Understanding
