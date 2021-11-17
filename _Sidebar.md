@@ -10,8 +10,6 @@
 ## 📝 Documentatie
 * [D3.js](https://github.com/jody29/frontend-data/wiki/D3.js)
 
-## 🖊️ Notities
-
 ## 📈 Evaluatie
 * [Evaluatie](https://github.com/jody29/frontend-data/wiki/Evaluatie)
 * [Rubric](https://github.com/jody29/frontend-data/wiki/Rubric)
