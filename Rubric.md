@@ -115,13 +115,13 @@
 * ✅ Process is properly documented
 
 ### 5-6
-* Choices are evaluated and documented
-* Progress is demonstrated
-* Work tells a story
+* ✅ Choices are evaluated and documented
+* ✅ Progress is demonstrated
+* ✅ Work tells a story
 
 ### 7-8
-* Significant progress or iterations are demonstrated
-* Storytelling principles are applied
+* ❓ Significant progress or iterations are demonstrated
+* ✅ Storytelling principles are applied
 
 ### 9-10
 * ❓ What you did this course is amazing
