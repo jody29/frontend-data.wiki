@@ -151,7 +151,7 @@ Eerst creëer ik met d3 een h2 element. Dit h2 element krijgt de naam van de gem
         .duration(1000) // transition should take a second
         .attr('width', (value * 300) / 100) // width should go from 0 to the right percentage
         .attr('fill', () => {
-            if (value <= 50) { // allready explained this on row 42 but now i use the value instead of percentage
+            if (value <= 50) { // already explained this on row 42 but now i use the value instead of percentage
                 return colors[0].color
             } else if (value <= 60) {
                 return colors[1].color
@@ -166,4 +166,46 @@ Eerst creëer ik met d3 een h2 element. Dit h2 element krijgt de naam van de gem
             }
         })  
     })
+```
+## Legenda
+Om te laten zien waar alle kleuren in de kaart voor staan, maak ik een legenda die aangeeft welke kleur welk percentage is.
+
+Eerst definieer ik de breedte en hoogte van het SVG element waar de legenda in komt. De innerPadding is de afstand die de blokken moeten krijgen tussen elkaar. Nu deze zijn gedefinieerd selecteer ik het SVG element dat ik wil gebruiken. Deze geef ik de eerder gedefinieerde hoogte en breedte mee. Daarna voeg ik voor elke kleur die er is een g element toe aan de SVG.
+
+```js
+function renderLegend(colors) { // define function renderLegend with colors as parameter
+    const width = 150 // width for the svg
+    const height = 280 // height for the svg
+    const innerPadding = 30 // innerPadding for the svg
+
+    const svg = d3.select('#legend') // select svg with id legend
+    .attr('width', width) // assign width to the svg
+    .attr('height', height) // assign height to the svg
+    .attr('transform', 'translate(350, -290)') // svg should go up a bit, so it's visible
+
+    const g = svg.selectAll('g') // select groups in the svg
+    .data(colors, (d) => d.colors) // every color is a data object
+    .join('g') // for every color make a color
+    .attr('class', 'legend') // add class legend to group element
+```
+Nadat alle variabelen zijn aangemaakt, kan ik beginnen met het maken van de rectangles. De rectangles krijgen een vaste breedte en hoogte mee. Ook de x coördinaten zijn allemaal hetzelfde. Alleen het y element wordt bepaald aan de hand van de index en de innerPadding. Zo staan de rectangles niet allemaal over elkaar. De rectangles krijgen daarna allemaal een kleur. Hier wordt gewoon geloopt door alle kleuren die in mijn colors array staan.
+
+Naast de rectangles komt er nog tekst die aangeeft wat de kleur betekent. De tekst elementen krijgen dezelfde y coördinaten als de rectangles. Zo staat alles gelijk. De inhoud van de tekst zal de percentage zijn.
+
+```js
+const rect = g.append('rect') // add rectangle to g
+    .attr('width', 20) // width is 20
+    .attr('height', 20) // height is 20
+    .attr('x', 20) // go 20px to the right on the x axis
+    .attr('y', (d, i) => d.value + (i * innerPadding) - 15) // y is the value + index * 30 - 15 so each rect will be a bit lower
+    .attr('fill', (d) => d.color) // fill should be the current color
+    .attr('stroke', 'white') // stroke is white
+    .style('opacity', '.5') // opacity is .5
+
+    const text = g.append('text') // add text element
+    .text((d) => 'onder ' + d.value + '%') // add text to the text element
+    .attr('x', 60) // go 60px to the right
+    .attr('y', (d, i) => d.value + (i * innerPadding)) // same as the rectangles
+    .style('fill', 'white') // color of the text should be white
+    .style('font-family', 'sans-serif') // font of the text is sans-serif
 ```
